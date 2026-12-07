@@ -273,6 +273,7 @@ Publish the website in the given URL.
 ![alt text](<Screenshot 2026-12-07 184731.png>)
 ![alt text](<Screenshot 2026-12-07 184801.png>)
 ![alt text](<Screenshot 2026-12-07 184816.png>)
+![alt text](<Screenshot 2026-12-07 184829.png>)
 ![alt text](<Screenshot 2026-12-07 185612.png>)
 
 # RESULT:
