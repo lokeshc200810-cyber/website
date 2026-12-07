@@ -1,31 +1,43 @@
 # Ex.05 Restaurant Website
+
 # Date:7/12/1026
+
 # AIM:
+
 To develop a static Restaurant website to display the food items and services provided by them.
 
 # DESIGN STEPS:
+
 ## Step 1:
+
 Requirement collection.
 
 ## Step 2:
+
 Creating the layout using HTML and CSS.
 
 ## Step 3:
+
 Updating the sample content.
 
 ## Step 4:
+
 Choose the appropriate style and color scheme.
 
 ## Step 5:
+
 Validate the layout in various browsers.
 
 ## Step 6:
+
 Validate the HTML code.
 
 ## Step 7:
+
 Publish the website in the given URL.
 
 # PROGRAM:
+
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -183,7 +195,7 @@ Publish the website in the given URL.
       <img src="coffe.jpg" alt="Coffe">
       <h3>Coffe</h3>
       <p>Coffee is a brewed beverage made from the roasted, ground seeds (commonly called beans) of the Coffea plant.</p>
-    
+
   </div>
 </section>
 
@@ -241,7 +253,7 @@ Publish the website in the given URL.
     const name = document.getElementById('name').value.trim();
     const email = document.getElementById('email').value.trim();
     const message = document.getElementById('message').value.trim();
-    
+
     if(name && email && message) {
       alert(`Thank you, ${name}! We have received your message.`);
       form.reset();
@@ -255,13 +267,14 @@ Publish the website in the given URL.
 </html>
 
 ```
+
 # OUTPUT:
-![alt text](<../Screenshot 2026-12-07 184912.png>)
-![alt text](<../Screenshot 2026-12-07 184731.png>)
-![alt text](<../Screenshot 2026-12-07 184801.png>)
-![alt text](<../Screenshot 2026-12-07 184816.png>)
-![alt text](<../Screenshot 2026-12-07 184829.png>)
-![alt text](<../Screenshot 2026-12-07 185612.png>)
+![alt text](<Screenshot 2026-12-07 184912.png>)
+![alt text](<Screenshot 2026-12-07 184731.png>)
+![alt text](<Screenshot 2026-12-07 184801.png>)
+![alt text](<Screenshot 2026-12-07 184816.png>)
+![alt text](<Screenshot 2026-12-07 185612.png>)
 
 # RESULT:
+
 The program for designing software company website using HTML and CSS is completed successfully.
